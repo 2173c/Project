@@ -1,0 +1,17 @@
+langchain
+langchain_groq
+langchain-community
+groq
+speechrecognition
+pyaudio
+gtts
+playsound==1.2.2
+langdetect
+deep-translator
+python-dotenv
+fastapi
+uvicorn
+bcrypt
+pyjwt
+pandas
+tabulate
